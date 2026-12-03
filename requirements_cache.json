@@ -500,5 +500,18 @@
     },
     "https://www.gamerpower.com/open/the-sims-4-free-maker-packs": {
         "resolved_url": "https://www.ea.com/games/the-sims/the-sims-4/store/categories/maker-packs"
+    },
+    "https://www.gamerpower.com/open/3on3-freestyle-10th-anniversary-memory-pack-steam-giveaway": {
+        "resolved_url": "https://store.steampowered.com/app/5665770/3on3_FreeStyle_10th_Anniversary_Memory_Pack/",
+        "requirements": "Mínimos:\nRequer um sistema operativo e processador de 64 bits\nSistema Operativo:\nWindows 10 64 bit\nProcessador:\nCore i3-4370\nPlaca gráfica:\nGeForce GT 730"
+    },
+    "5665770": "Mínimos:\nRequer um sistema operativo e processador de 64 bits\nSistema Operativo:\nWindows 10 64 bit\nProcessador:\nCore i3-4370\nPlaca gráfica:\nGeForce GT 730",
+    "https://www.gamerpower.com/open/edge-of-memories-legacy-costume-pack-steam-giveaway": {
+        "resolved_url": "https://store.steampowered.com/app/3896600/Edge_of_Memories_Legacy_Costume_Pack/",
+        "requirements": null
+    },
+    "3896600": null,
+    "https://www.gamerpower.com/open/overclocked-a-history-of-violence-gog-giveaway": {
+        "resolved_url": "https://www.gog.com/en/game/overclocked_a_history_of_violence"
     }
 }
