@@ -1,6 +1,20 @@
 {
     "search_links": [
         {
+            "title": "Jogos - 3500 jogos online grátis!",
+            "url": "https://www.1001jogos.pt",
+            "source": "Serper (Google)",
+            "discovered_at": "06/12/2026",
+            "last_seen": "06/12/2026"
+        },
+        {
+            "title": "Poki - Jogos Online Grátis - Jogue Agora!",
+            "url": "https://poki.com/br",
+            "source": "Serper (Google)",
+            "discovered_at": "06/12/2026",
+            "last_seen": "06/12/2026"
+        },
+        {
             "title": "Jogos de PC gratuitos para jogar em 2024",
             "url": "https://www.fixgamingchannel.com/pt/free-pc-gaming-gemstop-free-pc-games-to-play-now",
             "source": "Serper (Google)",
@@ -71,13 +85,6 @@
             "last_seen": "04/12/2026"
         },
         {
-            "title": "5 jogos grátis para curtir o fim de semana no PC, consoles e mobile (30)",
-            "url": "https://www.estadao.com.br/tecmundo/voxel/503381-5-jogos-gratis-para-curtir-o-fim-de-semana-no-pc-consoles-e-mobile-30",
-            "source": "Serper (Google)",
-            "discovered_at": "26/11/2026",
-            "last_seen": "29/11/2026"
-        },
-        {
             "title": "5 jogos grátis para curtir o fim de semana no PC, consoles e dispositivos móveis (25)",
             "url": "https://www.estadao.com.br/tecmundo/voxel/504126-5-jogos-gratis-para-curtir-o-fim-de-semana-no-pc-consoles-e-dispositivos-moveis-25",
             "source": "Serper (Google)",
@@ -110,7 +117,7 @@
             "url": "https://www.nerdmaldito.com/2020/04/lista-de-jogos-gratis.html",
             "source": "Google/Bing",
             "discovered_at": "10/11/2026",
-            "last_seen": "04/12/2026"
+            "last_seen": "06/12/2026"
         },
         {
             "title": "Steam Curator: Só Jogos Gratis",
@@ -131,35 +138,35 @@
             "url": "https://store.steampowered.com/curator/6267774-Jogos-Gr%25C3%25A1tis-BR",
             "source": "Serper (Google)",
             "discovered_at": "08/10/2026",
-            "last_seen": "04/12/2026"
+            "last_seen": "06/12/2026"
         },
         {
             "title": "Baixe jogos grátis para Windows: FPS, estratégia, RPGs",
             "url": "https://br.uptodown.com/windows/games",
             "source": "Serper (Google)",
             "discovered_at": "08/10/2026",
-            "last_seen": "05/12/2026"
+            "last_seen": "06/12/2026"
         },
         {
             "title": "计划发行日期: 即将宣布",
             "url": "https://store.steampowered.com/app/4082860",
             "source": "Serper (Google)",
             "discovered_at": "08/10/2026",
-            "last_seen": "05/12/2026"
+            "last_seen": "06/12/2026"
         },
         {
             "title": "Final Offer: 100% Off",
             "url": "https://store.steampowered.com/app/4082860/Final_Offer_100_Off",
             "source": "Serper (Google)",
             "discovered_at": "08/10/2026",
-            "last_seen": "05/12/2026"
+            "last_seen": "06/12/2026"
         },
         {
             "title": "Epic Games Store | Baixe e jogue jogos para PC, mods, DLCs ...",
             "url": "https://store.epicgames.com",
             "source": "Serper (Google)",
             "discovered_at": "08/10/2026",
-            "last_seen": "04/12/2026"
+            "last_seen": "06/12/2026"
         },
         {
             "title": "Download A Free PC Game Every Week - Epic Games Store",
@@ -173,21 +180,21 @@
             "url": "https://store.steampowered.com/genre/Free%20to%20Play",
             "source": "Serper (Google)",
             "discovered_at": "29/07/2026",
-            "last_seen": "05/12/2026"
+            "last_seen": "06/12/2026"
         },
         {
             "title": "Os melhores jogos grátis para PC",
             "url": "https://store.epicgames.com/collection/top-free-to-play",
             "source": "Serper (Google)",
             "discovered_at": "29/07/2026",
-            "last_seen": "04/12/2026"
+            "last_seen": "06/12/2026"
         },
         {
             "title": "Jogos Online Grátis | Jogue Agora na CrazyGames!",
             "url": "https://www.crazygames.com/br",
             "source": "Serper (Google)",
             "discovered_at": "23/06/2026",
-            "last_seen": "05/12/2026"
+            "last_seen": "06/12/2026"
         },
         {
             "title": "Recanto dos Jogos Leves",
@@ -208,8 +215,8 @@
             "url": "https://store.steampowered.com",
             "source": "Serper (Google)",
             "discovered_at": "23/06/2026",
-            "last_seen": "04/12/2026"
+            "last_seen": "06/12/2026"
         }
     ],
-    "last_update": "2026-12-05T22:40:15.135207"
+    "last_update": "2026-12-06T22:44:37.510200"
 }
