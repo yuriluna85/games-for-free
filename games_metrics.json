@@ -1,16 +1,15 @@
 {
-    "last_updated": "2026-12-06T22:44:37.513121",
+    "last_updated": "2026-12-08T04:56:10.750497",
     "metrics": {
         "total_active_free_games": 41,
         "total_upcoming_promotions": 1,
-        "total_indexed_web_search_links": 31,
-        "total_records": 73
+        "total_indexed_web_search_links": 30,
+        "total_records": 72
     },
     "platform_distribution": {
-        "Epic Games": 4,
+        "Epic Games": 5,
         "PC, Playstation 4, Xbox One": 4,
         "PC, Playstation 5, Android, iOS": 1,
-        "PC, Playstation 5, Playstation 4": 1,
         "PC, Playstation 5, Xbox One": 1,
         "PC, Playstation 5, Xbox Series X|S, Playstation 4, Xbox One": 2,
         "PC, Playstation 5, Xbox Series X|S, Playstation 4, Xbox One, Android, iOS": 2,
