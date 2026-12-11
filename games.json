@@ -1,6 +1,13 @@
 {
     "search_links": [
         {
+            "title": "Jogos AAA Gratuitos da EA | Experiência de Sucesso Sem Custo",
+            "url": "https://www.ea.com/pt-br/games/library/freetoplay",
+            "source": "Serper (Google)",
+            "discovered_at": "11/12/2026",
+            "last_seen": "11/12/2026"
+        },
+        {
             "title": "Como faço para resgatar jogos grátis na EGS para dispositivos móveis?",
             "url": "https://www.epicgames.com/help/epic-games-store-c-32735058/tutorials-c-31292734/como-faco-para-resgatar-jogos-gratis-na-egs-para-dispositivos-moveis-a16031181",
             "source": "Serper (Google)",
@@ -19,14 +26,14 @@
             "url": "https://www.1001jogos.pt",
             "source": "Serper (Google)",
             "discovered_at": "06/12/2026",
-            "last_seen": "06/12/2026"
+            "last_seen": "11/12/2026"
         },
         {
             "title": "Poki - Jogos Online Grátis - Jogue Agora!",
             "url": "https://poki.com/br",
             "source": "Serper (Google)",
             "discovered_at": "06/12/2026",
-            "last_seen": "06/12/2026"
+            "last_seen": "11/12/2026"
         },
         {
             "title": "Jogos de PC gratuitos para jogar em 2024",
@@ -148,5 +155,5 @@
             "last_seen": "11/12/2026"
         }
     ],
-    "last_update": "2026-12-11T07:50:47.872002"
+    "last_update": "2026-12-11T08:00:07.193946"
 }
