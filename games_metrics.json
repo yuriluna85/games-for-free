@@ -1,10 +1,10 @@
 {
-    "last_updated": "2026-12-17T20:02:19.451602",
+    "last_updated": "2026-12-17T20:28:21.240093",
     "metrics": {
         "total_active_free_games": 44,
         "total_upcoming_promotions": 1,
-        "total_indexed_web_search_links": 28,
-        "total_records": 73
+        "total_indexed_web_search_links": 29,
+        "total_records": 74
     },
     "platform_distribution": {
         "Epic Games": 8,
