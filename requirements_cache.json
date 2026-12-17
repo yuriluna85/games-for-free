@@ -543,5 +543,18 @@
     },
     "https://www.gamerpower.com/open/courier-of-the-dead-epic-games-giveaway": {
         "resolved_url": "https://www.gamerpower.com/open/courier-of-the-dead-epic-games-giveaway"
+    },
+    "https://www.gamerpower.com/open/train-sim-world-7-metrolink-holiday-train-pack-steam-dlc-giveaway": {
+        "resolved_url": "https://store.steampowered.com/app/4680240/Train_Sim_World_7_Metrolink_Holiday_Train_Pack/",
+        "requirements": null
+    },
+    "4680240": null,
+    "https://www.gamerpower.com/open/train-simulator-classic-the-holiday-express-steam-dlc-giveaway": {
+        "resolved_url": "https://store.steampowered.com/app/222621/The_Holiday_Express/",
+        "requirements": "Mínimos:\nSistema Operativo *:\nWindows®  Vista / 7 / 8\nProcessador:\n2.8 GHz Core 2 Duo (3.2 GHz Core 2 Duo recommended), AMD Athlon MP (multiprocessor variant or comparable processors)\nMemória:\n2 GB de RAM\nPlaca gráfica:\n512 MB with Pixel Shader 3.0 (AGP PCIe only)\nDirectX:\nVersão 9.0c\nRede:\nLigação à Internet de banda larga\nEspaço no disco:\nRequer 6 GB de espaço livre\nPlaca de som:\nDirect X 9.0c compatible\nNotas adicionais:\nQuicktime Player is required for playing the videos"
+    },
+    "222621": "Mínimos:\nSistema Operativo *:\nWindows®  Vista / 7 / 8\nProcessador:\n2.8 GHz Core 2 Duo (3.2 GHz Core 2 Duo recommended), AMD Athlon MP (multiprocessor variant or comparable processors)\nMemória:\n2 GB de RAM\nPlaca gráfica:\n512 MB with Pixel Shader 3.0 (AGP PCIe only)\nDirectX:\nVersão 9.0c\nRede:\nLigação à Internet de banda larga\nEspaço no disco:\nRequer 6 GB de espaço livre\nPlaca de som:\nDirect X 9.0c compatible\nNotas adicionais:\nQuicktime Player is required for playing the videos",
+    "https://www.gamerpower.com/open/epic-extras-epic-games-giveaway": {
+        "resolved_url": "https://www.gamerpower.com/open/epic-extras-epic-games-giveaway"
     }
 }
