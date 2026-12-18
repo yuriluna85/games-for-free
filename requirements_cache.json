@@ -556,5 +556,22 @@
     "222621": "Mínimos:\nSistema Operativo *:\nWindows®  Vista / 7 / 8\nProcessador:\n2.8 GHz Core 2 Duo (3.2 GHz Core 2 Duo recommended), AMD Athlon MP (multiprocessor variant or comparable processors)\nMemória:\n2 GB de RAM\nPlaca gráfica:\n512 MB with Pixel Shader 3.0 (AGP PCIe only)\nDirectX:\nVersão 9.0c\nRede:\nLigação à Internet de banda larga\nEspaço no disco:\nRequer 6 GB de espaço livre\nPlaca de som:\nDirect X 9.0c compatible\nNotas adicionais:\nQuicktime Player is required for playing the videos",
     "https://www.gamerpower.com/open/epic-extras-epic-games-giveaway": {
         "resolved_url": "https://www.gamerpower.com/open/epic-extras-epic-games-giveaway"
+    },
+    "https://www.gamerpower.com/open/hitman-woa-the-undying-pack-steam-giveaway": {
+        "resolved_url": "https://store.steampowered.com/agecheck/app/2828470/"
+    },
+    "https://www.gamerpower.com/open/vampire-party-steam-giveaway": {
+        "resolved_url": "https://store.steampowered.com/app/5711280/Vampire_Party/",
+        "requirements": "Mínimos:\nRequer um sistema operativo e processador de 64 bits\nSistema Operativo:\nWindows 10 64-bit (version 21H1 or newer)\nProcessador:\nIntel Core i3-4130 / AMD FX-6300 or equivalent (x64 with SSE2)\nMemória:\n4 GB de RAM\nPlaca gráfica:\nNVIDIA GeForce GTX 750 Ti / AMD Radeon R7 260X / Intel UHD 620, 2 GB VRAM\nDirectX:\nVersão 11\nEspaço no disco:\nRequer 2 GB de espaço livre\nNotas adicionais:\nControllers recommended for local multiplayer."
+    },
+    "5711280": "Mínimos:\nRequer um sistema operativo e processador de 64 bits\nSistema Operativo:\nWindows 10 64-bit (version 21H1 or newer)\nProcessador:\nIntel Core i3-4130 / AMD FX-6300 or equivalent (x64 with SSE2)\nMemória:\n4 GB de RAM\nPlaca gráfica:\nNVIDIA GeForce GTX 750 Ti / AMD Radeon R7 260X / Intel UHD 620, 2 GB VRAM\nDirectX:\nVersão 11\nEspaço no disco:\nRequer 2 GB de espaço livre\nNotas adicionais:\nControllers recommended for local multiplayer.",
+    "https://www.gamerpower.com/open/circle-empires-gog-giveaway": {
+        "resolved_url": "https://www.gog.com/en/game/circle_empires"
+    },
+    "https://www.gamerpower.com/open/breathedge-steam-key-giveaway": {
+        "resolved_url": "https://www.fanatical.com/en/game/breathedge"
+    },
+    "https://www.gamerpower.com/open/nightholme-playtest-steam-key-giveaway": {
+        "resolved_url": "https://na.alienwarearena.com/ucf/show/2176958/Giveaway/nightholme-playtest-key-giveaway"
     }
 }
