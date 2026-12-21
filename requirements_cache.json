@@ -576,5 +576,13 @@
     },
     "https://www.gamerpower.com/open/bebok-invasion-xbox-giveaway": {
         "resolved_url": "https://www.xbox.com/en-US/games/store/bebok-invasion/9nmsm9fhgqx4"
+    },
+    "https://www.gamerpower.com/open/avatar-legends-the-fighting-game-tagah-character-pack-steam-dlc-giveaway": {
+        "resolved_url": "https://store.steampowered.com/app/5557680/Avatar_Legends_The_Fighting_Game_Tagah_Character_Pack/",
+        "requirements": "Mínimos:\nRequer um sistema operativo e processador de 64 bits"
+    },
+    "5557680": "Mínimos:\nRequer um sistema operativo e processador de 64 bits",
+    "https://www.gamerpower.com/open/demonic-mahjong-epic-games-giveaway": {
+        "resolved_url": "https://www.gamerpower.com/open/demonic-mahjong-epic-games-giveaway"
     }
 }
