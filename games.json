@@ -1,6 +1,13 @@
 {
     "search_links": [
         {
+            "title": "Jogos grátis mais populares para PC",
+            "url": "https://store.epicgames.com/collection/most-popular-free-to-play",
+            "source": "Serper (Google)",
+            "discovered_at": "24/12/2026",
+            "last_seen": "24/12/2026"
+        },
+        {
             "title": "Baixe jogos grátis para Windows: FPS, estratégia, RPGs",
             "url": "https://br.uptodown.com/windows/games",
             "source": "Serper (Google)",
@@ -33,7 +40,7 @@
             "url": "https://www.reddit.com/r/jogatina/comments/1ys0v0x/jogos_gr%C3%A1tis_para_resgatar_agora_2312_fortune",
             "source": "Serper (Google)",
             "discovered_at": "23/12/2026",
-            "last_seen": "23/12/2026"
+            "last_seen": "24/12/2026"
         },
         {
             "title": "Extensão para navegador resgata jogos grátis da Epic Games Store e da Steam sozinha, sem precisar abrir as lojas - Arkade",
@@ -267,5 +274,5 @@
             "last_seen": "24/12/2026"
         }
     ],
-    "last_update": "2026-12-24T20:39:19.155791"
+    "last_update": "2026-12-24T20:55:21.285060"
 }
