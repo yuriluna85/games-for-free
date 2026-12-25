@@ -1,13 +1,14 @@
 {
-    "last_updated": "2026-12-24T21:14:32.377777",
+    "last_updated": "2026-12-25T21:15:26.429903",
     "metrics": {
-        "total_active_free_games": 47,
+        "total_active_free_games": 48,
         "total_upcoming_promotions": 1,
-        "total_indexed_web_search_links": 39,
-        "total_records": 87
+        "total_indexed_web_search_links": 29,
+        "total_records": 78
     },
     "platform_distribution": {
         "Epic Games": 8,
+        "GOG": 1,
         "PC, Playstation 4, Xbox One": 3,
         "PC, Playstation 5, Android, iOS": 1,
         "PC, Playstation 5, Xbox One": 1,
